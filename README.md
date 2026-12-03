@@ -35,7 +35,7 @@ ESP32 firmware for a desk light with warm-white and cool-white LEDs. It turns on
 
 1. Install [VS Code](https://code.visualstudio.com/) and the PlatformIO extension.
 2. Clone this repo and open the folder in VS Code.
-3. The main code can be found in `src/main`. You can use the `secrets.h` file to input your internet information (WiFi details and OTA password) to connect to your microcontroller. Else, you can hardcode your internet information to `main` as well.
+3. The main code can be found in `src/main.cpp`. You can use the `secrets.h.example` file to input your internet information (WiFi details and OTA password) to connect to your microcontroller. Else, you can hardcode your internet information to `main.cpp` as well.
 4. Build and upload with PlatformIO. Flash your microcontroller. After that, OTA uploads work while the board is on your network.
 
 ## Usage
